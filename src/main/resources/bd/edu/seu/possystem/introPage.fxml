@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="387.0" prefWidth="518.0" style="-fx-background-color: White;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.possystem.controllers.IntroductionController">
+   <children>
+      <Label layoutX="123.0" layoutY="26.0" text="Point of Sale System" textFill="#6343cd" underline="true">
+         <font>
+            <Font name="Garamond Bold" size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="66.0" layoutY="92.0" />
+      <Label layoutX="46.0" layoutY="85.0" text="Key Features" textFill="#a1073a">
+         <font>
+            <Font name="System Bold Italic" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="64.0" layoutY="126.0" text="1. Sign Up Account">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="64.0" layoutY="153.0" text="2. Sign In Account">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="65.0" layoutY="181.0" text="3. Dashboard">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="64.0" layoutY="208.0" text="4. Place and Order">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="63.0" layoutY="262.0" text="6. Product Management">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="63.0" layoutY="290.0" text="7. Stock Management">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="63.0" layoutY="316.0" text="8. Revenue Management">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Separator layoutX="245.0" layoutY="82.0" orientation="VERTICAL" prefHeight="268.0" prefWidth="6.0" />
+      <Label layoutX="274.0" layoutY="81.0" text="Developed by" textFill="#a1073a">
+         <font>
+            <Font name="System Bold Italic" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="281.0" layoutY="290.0" text="Md. Mahmud Hossain">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="281.0" layoutY="314.0" text="2024000000269">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="158.0" fitWidth="161.0" layoutX="292.0" layoutY="119.0">
+         <image>
+            <Image url="@images/Profile%20Image.png" />
+         </image>
+      </ImageView>
+      <Button layoutX="438.0" layoutY="335.0" mnemonicParsing="false" onAction="#goToLogin" style="-fx-background-color: Black; -fx-text-fill: white;" text="NEXT" textFill="#010f11" />
+      <Label layoutX="64.0" layoutY="235.0" text="5. Invoice">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
